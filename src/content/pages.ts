@@ -46,7 +46,28 @@ export const offerings = [
   },
 ];
 
-export const moreProjects = ["Chris Corsini", "Advenz", "In-Visible Design", "Baby King", "Veg Tables", "Tranqui-lia Beds", "Sandial Collectives", "Suzy"];
+export const portfolio = [
+  { name: "Boomerang", image: "/work/boomerang.jpg" },
+  { name: "Royal Team", image: "/work/royal.jpg" },
+  { name: "Purpose Build", image: "/work/purpose.jpg" },
+  { name: "APAC FARMICS", image: "/work/apac.jpg" },
+  { name: "Webflow Consultancy", image: "/work/webflow.jpg" },
+  { name: "My Daily Store", image: "/work/mydaily.jpg" },
+  { name: "Design Project", image: "/work/design.jpg" },
+  { name: "WordPress", image: "/work/wordpress.jpg" },
+  { name: "Couple Trails", image: "/work/couple.jpg" },
+  { name: "GetGoing", image: "/work/getgoing.jpg" },
+  { name: "Chris Corsini", image: "/work/chris.jpg" },
+  { name: "Advenz", image: "/work/advenz.jpg" },
+  { name: "Black Friday Banner", image: "/work/blackfriday.jpg" },
+  { name: "In-Visible Design", image: "/work/invisible.jpg" },
+  { name: "Baby King", image: "/work/babyking.jpg" },
+  { name: "Veg Tables", image: "/work/veg.jpg" },
+  { name: "Tranqui-lia Beds", image: "/work/tranquilia.jpg" },
+  { name: "Sandial Collectives", image: "/work/sandial.jpg" },
+  { name: "Suzy", image: "/work/suzy.jpg" },
+  { name: "Vision Craft Studio", image: "/work/vision.jpg" },
+];
 
 export const openings = [
   { role: "UI/UX Designer", count: 2 },

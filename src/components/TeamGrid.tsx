@@ -25,7 +25,7 @@ export default function TeamGrid() {
           {shown.map((m, i) => (
             <article key={`${group}-${m.name}`} className="enter rounded-3xl bg-white p-2 pb-4" style={{ animationDelay: `${i * 0.04}s` }}>
               {m.image ? (
-                <Image src={m.image} alt={m.name} width={480} height={480} className="aspect-square w-full rounded-2xl object-cover" />
+                <Image src={m.image} alt={m.name} width={480} height={480} className="aspect-square w-full rounded-2xl object-cover object-top" />
               ) : (
                 <div aria-hidden="true" className={`relative grid aspect-square place-items-center overflow-hidden rounded-2xl text-white ${tones[i % 3]}`}>
                   <span className="float-card absolute -top-8 -right-8 size-28 rounded-full bg-white/15" style={{ animationDelay: `-${i * 0.6}s` }} />

@@ -32,14 +32,14 @@ export const members: { name: string; role: string; group: string; image?: strin
   { name: "Manish Kumar", role: "Head of UI & UX", group: "Design" },
   { name: "Kirti Thakur", role: "Sr. Shopify Developer", group: "Development" },
   { name: "Nishant Thakur", role: "Sr. Frontend Developer", group: "Development" },
-  { name: "Muskan Sharma", role: "CMS Developer", group: "Development" },
+  { name: "Muskan Sharma", role: "CMS Developer", group: "Development", image: "/team/muskan.jpg" },
   { name: "Kamal Kishor", role: "Frontend Developer (Webflow)", group: "Development" },
   { name: "Sanjeev Dhiman", role: "Web Developer", group: "Development" },
   { name: "Jitesh Verma", role: "Web Developer", group: "Development" },
-  { name: "Amit Kumar", role: "Web Developer", group: "Development" },
+  { name: "Amit Kumar", role: "Web Developer", group: "Development", image: "/team/amit.jpg" },
   { name: "Arpit Sharma", role: "Frontend Developer", group: "Development" },
   { name: "Rajani Thakur", role: "Web Developer", group: "Development" },
-  { name: "Ananya Narang", role: "Web Developer", group: "Development" },
+  { name: "Ananya Narang", role: "Web Developer", group: "Development", image: "/team/ananya.jpg" },
   { name: "Parvati Devi", role: "Office Executive", group: "Operations" },
 ];
 
