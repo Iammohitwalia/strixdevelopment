@@ -13,6 +13,8 @@ import TechStack from "@/components/TechStack";
 import Why from "@/components/Why";
 import Work from "@/components/Work";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   return (
     <div className="flow-root">

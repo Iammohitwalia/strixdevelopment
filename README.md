@@ -22,8 +22,17 @@ The endpoint has a hidden bot field but no rate limit. Add one at the host if sp
 ## Editing content
 - Menu, projects, team, reviews, FAQ, contact details: `src/content/site.ts`
 - Technologies: `src/content/tech.ts`
+- Services, job openings, values, FAQ page: `src/content/pages.ts`
+- Privacy and terms text: the page files in `src/app/`
 - Hero project board: `src/content/board.ts`
 - Images: `public/`. The work cards use illustrations in `public/work/`.
 
+## Pages
+`/`, `/about`, `/services`, `/work`, `/team`, `/careers`, `/contact`, `/faq`, `/privacy-policy`, `/terms-and-condition`.
+Old WordPress addresses redirect in `next.config.ts`.
+
+The job application form uses the same Resend variables as the contact form. Without them it opens the
+visitor's email app and asks them to attach their CV.
+
 ## Not built yet
-Team page and other inner pages.
+Individual project pages (no project descriptions available yet).

@@ -1,11 +1,11 @@
 export const nav = [
-  { href: "#services", label: "Services", icon: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" },
-  { href: "#tech", label: "Technology", icon: "M16 18l6-6-6-6M8 6l-6 6 6 6" },
-  { href: "#work", label: "Work", icon: "M2 7h20v13H2zM16 7V4H8v3" },
-  { href: "#process", label: "Process", icon: "M22 12h-4l-3 9L9 3l-3 9H2" },
-  { href: "#team", label: "Team", icon: "M9 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M17 3a4 4 0 0 1 0 8M22 21v-2a5 5 0 0 0-3-4" },
-  { href: "#faq", label: "FAQ", icon: "M12 22a10 10 0 1 0 0-20a10 10 0 0 0 0 20zM9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18h.01" },
-  { href: "#contact", label: "Contact", icon: "M4 4h16v16H4zM4 6l8 7 8-7" },
+  { href: "/services", label: "Services", icon: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" },
+  { href: "/work", label: "Work", icon: "M2 7h20v13H2zM16 7V4H8v3" },
+  { href: "/about", label: "About", icon: "M12 22a10 10 0 1 0 0-20a10 10 0 0 0 0 20zM12 11v5M12 8h.01" },
+  { href: "/team", label: "Team", icon: "M9 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8zM2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M17 3a4 4 0 0 1 0 8M22 21v-2a5 5 0 0 0-3-4" },
+  { href: "/careers", label: "Careers", icon: "M22 12h-4l-3 9L9 3l-3 9H2" },
+  { href: "/faq", label: "FAQ", icon: "M12 22a10 10 0 1 0 0-20a10 10 0 0 0 0 20zM9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18h.01" },
+  { href: "/contact", label: "Contact", icon: "M4 4h16v16H4zM4 6l8 7 8-7" },
 ];
 
 export const projects = [
@@ -27,6 +27,24 @@ export const team = [
   { name: "Mohit Walia", role: "Head of Web Development", image: "/team/mohit.jpg" },
 ];
 
+// Add `image: "/team/name.jpg"` to show a photo instead of initials
+export const members: { name: string; role: string; group: string; image?: string }[] = [
+  { name: "Manish Kumar", role: "Head of UI & UX", group: "Design" },
+  { name: "Kirti Thakur", role: "Sr. Shopify Developer", group: "Development" },
+  { name: "Nishant Thakur", role: "Sr. Frontend Developer", group: "Development" },
+  { name: "Muskan Sharma", role: "CMS Developer", group: "Development" },
+  { name: "Kamal Kishor", role: "Frontend Developer (Webflow)", group: "Development" },
+  { name: "Sanjeev Dhiman", role: "Web Developer", group: "Development" },
+  { name: "Jitesh Verma", role: "Web Developer", group: "Development" },
+  { name: "Amit Kumar", role: "Web Developer", group: "Development" },
+  { name: "Arpit Sharma", role: "Frontend Developer", group: "Development" },
+  { name: "Rajani Thakur", role: "Web Developer", group: "Development" },
+  { name: "Ananya Narang", role: "Web Developer", group: "Development" },
+  { name: "Parvati Devi", role: "Office Executive", group: "Operations" },
+];
+
+export const teamSize = team.length + members.length;
+
 export const contact = {
   email: "info@strixdevelopment.net",
   phones: ["+91 85570-17061", "+91 98059-97318"],
@@ -37,6 +55,7 @@ export const socials = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/strix-development-private-limited/" },
   { label: "Instagram", href: "https://www.instagram.com/strixdevelopment/" },
   { label: "Facebook", href: "https://www.facebook.com/Strixdevelopment" },
+  { label: "Upwork", href: "https://www.upwork.com/agencies/1353885887675305984/" },
 ];
 
 export const siteUrl = "https://strixdevelopment.net";

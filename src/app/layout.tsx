@@ -12,10 +12,9 @@ const description = "Strix designs and builds websites, online stores and web ap
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title,
+  title: { default: title, template: "%s | Strix Development" },
   description,
-  alternates: { canonical: "/" },
-  openGraph: { type: "website", url: "/", siteName: "Strix Development", title, description },
+  openGraph: { type: "website", siteName: "Strix Development", title, description },
   twitter: { card: "summary_large_image", title, description },
 };
 
