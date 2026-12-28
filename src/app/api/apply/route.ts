@@ -3,7 +3,7 @@ import { contact } from "@/content/site";
 
 const MAX_CV = 4 * 1024 * 1024;
 
-// Same setup as /api/contact: without RESEND_API_KEY and CONTACT_FROM it answers 501.
+// Same setup as /api/apply: without RESEND_API_KEY and CONTACT_FROM it answers 501.
 export async function POST(request: Request) {
   if (Number(request.headers.get("content-length") ?? 0) > MAX_CV + 100_000) {
     return Response.json({ error: "Upload is too large." }, { status: 413 });

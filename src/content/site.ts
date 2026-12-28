@@ -47,6 +47,8 @@ export const teamSize = team.length + members.length;
 
 export const contact = {
   email: "info@strixdevelopment.net",
+  // Contact form messages open in WhatsApp to this number (country code, digits only)
+  whatsapp: "918557017061",
   phones: ["+91 85570-17061", "+91 98059-97318"],
   address: "1st and 2nd Floor, Ner-Chowk, Distt. Mandi, Himachal Pradesh 175008, India",
 };

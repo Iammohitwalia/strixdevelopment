@@ -12,12 +12,13 @@ npm start
 ## Deploy
 Import the repository in Vercel (or any Node host). No settings are required.
 
-## Contact form
-Set these environment variables to send enquiries by email through Resend (see `.env.example`):
-`RESEND_API_KEY`, `CONTACT_FROM` (an address on a domain verified in Resend) and `CONTACT_TO`.
-Without them the form opens the visitor's email app with the message filled in.
+## Forms
+The contact form opens WhatsApp with the message filled in; the visitor presses send there.
+The number is `contact.whatsapp` in `src/content/site.ts`.
 
-The endpoint has a hidden bot field but no rate limit. Add one at the host if spam appears.
+The job application form (`/api/apply`) emails the application and CV through Resend when
+`RESEND_API_KEY` and `CONTACT_FROM` are set (see `.env.example`). Without them it opens the
+visitor's email app and asks them to attach the CV. The endpoint has no rate limit.
 
 ## Editing content
 - Menu, projects, team, reviews, FAQ, contact details: `src/content/site.ts`
@@ -30,9 +31,6 @@ The endpoint has a hidden bot field but no rate limit. Add one at the host if sp
 ## Pages
 `/`, `/about`, `/services`, `/work`, `/team`, `/careers`, `/contact`, `/faq`, `/privacy-policy`, `/terms-and-condition`.
 Old WordPress addresses redirect in `next.config.ts`.
-
-The job application form uses the same Resend variables as the contact form. Without them it opens the
-visitor's email app and asks them to attach their CV.
 
 ## Not built yet
 Individual project pages (no project descriptions available yet).

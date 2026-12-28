@@ -17,6 +17,10 @@ export default async function Footer() {
           <div className="col-span-3 md:col-span-1">
             <Link href="/"><Image src="/brand/logo.png" alt="Strix Development Pvt Ltd" width={220} height={56} /></Link>
             <p className="mt-3 max-w-sm text-neutral-300">{contact.address}</p>
+            <p className="mt-2 font-semibold">
+              <a href={`tel:${contact.phones[0].replace(/[^+\d]/g, "")}`} className="block hover:underline">{contact.phones[0]}</a>
+              <a href={`mailto:${contact.email}`} className="block break-words hover:underline">{contact.email}</a>
+            </p>
           </div>
           <Links title="Company" links={[{ label: "About", href: "/about" }, { label: "Services", href: "/services" }, { label: "Work", href: "/work" }, { label: "Team", href: "/team" }, { label: "Careers", href: "/careers" }]} />
           <Links title="Explore" links={[{ label: "Contact", href: "/contact" }, { label: "FAQ", href: "/faq" }, { label: "Privacy", href: "/privacy-policy" }, { label: "Terms", href: "/terms-and-condition" }]} />
